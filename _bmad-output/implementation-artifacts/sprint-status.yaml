@@ -1,0 +1,24 @@
+# Sprint Status — Bridge Bar Self-Service Announcements (MVP)
+# Story status definitions:
+#   backlog | ready-for-dev | in-progress | review | done
+
+generated: 2026-05-20
+last_updated: 2026-05-20
+project: sdd-kata-copilot
+project_key: BBAN
+tracking_system: file-system
+story_location: "_bmad-output/implementation-artifacts"
+
+development_status:
+  epic-1: in-progress
+  1-1-monorepo-scaffold: done
+  1-2-shared-render-parity-test: done
+  1-3-store-and-audit-log: skipped
+  1-4-stub-auth: done
+  1-5-spa-shell-and-routing: review
+  1-6-bridge-bar-empty-route: ready-for-dev
+  epic-1-retrospective: optional
+
+  epic-2: in-progress
+  2-1-add-new-announcement-from-template: review
+  epic-3: backlog

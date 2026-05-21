@@ -1,0 +1,27 @@
+{
+  "name": "sdd-kata-copilot",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "workspaces": [
+    "web",
+    "api",
+    "shared/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n web,api -c blue,green \"npm --workspace web run dev\" \"npm --workspace api run dev\"",
+    "build": "npm --workspace web run build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit -p web/tsconfig.json && tsc --noEmit -p api/tsconfig.json && tsc --noEmit -p shared/render/tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "concurrently": "^9.0.1",
+    "typescript": "^5.6.2",
+    "vitest": "^2.1.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

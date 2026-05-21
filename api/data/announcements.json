@@ -1,0 +1,38 @@
+[
+  {
+    "id": "78ca2877-4dc9-469f-905b-1e045b77924c",
+    "state": "Draft",
+    "templateId": "product-launch",
+    "templateVersion": "v1",
+    "fields": {},
+    "regions": [],
+    "schedule": null,
+    "createdBy": "maya",
+    "createdAt": "2026-05-20T11:04:18.578Z",
+    "updatedAt": "2026-05-20T11:04:18.578Z"
+  },
+  {
+    "id": "50064864-1bc4-4797-b334-83b49bb283eb",
+    "state": "Draft",
+    "templateId": "product-launch",
+    "templateVersion": "v1",
+    "fields": {},
+    "regions": [],
+    "schedule": null,
+    "createdBy": "admin",
+    "createdAt": "2026-05-20T11:06:28.892Z",
+    "updatedAt": "2026-05-20T11:06:28.892Z"
+  },
+  {
+    "id": "ef928c64-6f28-4615-8835-06ed6fe7e451",
+    "state": "Draft",
+    "templateId": "product-launch",
+    "templateVersion": "v1",
+    "fields": {},
+    "regions": [],
+    "schedule": null,
+    "createdBy": "admin",
+    "createdAt": "2026-05-20T11:08:40.864Z",
+    "updatedAt": "2026-05-20T11:08:40.864Z"
+  }
+]
